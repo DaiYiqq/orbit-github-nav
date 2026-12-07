@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T12:43:57.979Z",
-  "count": 3384,
+  "updatedAt": "2026-12-07T12:27:43.758Z",
+  "count": 3376,
   "queryCount": 49,
   "source": "GitHub Search API",
   "categories": [
@@ -10,7 +10,7 @@
       "icon": "sparkles",
       "color": "#7C5CFF",
       "desc": "LLM、多模态、训练与推理框架",
-      "count": 1429
+      "count": 1427
     },
     {
       "slug": "mcp",
@@ -18,7 +18,7 @@
       "icon": "plug",
       "color": "#0A84FF",
       "desc": "Model Context Protocol 服务端与客户端",
-      "count": 390
+      "count": 396
     },
     {
       "slug": "agent",
@@ -26,7 +26,7 @@
       "icon": "bot",
       "color": "#FF7A45",
       "desc": "自主智能体、编码代理、多智能体框架",
-      "count": 860
+      "count": 862
     },
     {
       "slug": "skills",
@@ -34,7 +34,7 @@
       "icon": "blocks",
       "color": "#30B0C7",
       "desc": "Claude Skills / Agent Skills / 提示词技能",
-      "count": 427
+      "count": 423
     },
     {
       "slug": "frontend",
@@ -50,7 +50,7 @@
       "icon": "server",
       "color": "#34C759",
       "desc": "Web 框架、API、微服务",
-      "count": 1083
+      "count": 1077
     },
     {
       "slug": "mobile",
@@ -58,7 +58,7 @@
       "icon": "phone",
       "color": "#FF9F0A",
       "desc": "iOS / Android / 跨平台 / 桌面应用",
-      "count": 633
+      "count": 637
     },
     {
       "slug": "devops",
@@ -66,7 +66,7 @@
       "icon": "cloud",
       "color": "#5E5CE6",
       "desc": "容器、K8s、CI/CD、可观测性",
-      "count": 412
+      "count": 413
     },
     {
       "slug": "database",
@@ -90,7 +90,7 @@
       "icon": "cpu",
       "color": "#8E8E93",
       "desc": "操作系统、编译器、Rust/C++ 基础设施",
-      "count": 313
+      "count": 309
     },
     {
       "slug": "data",
@@ -98,7 +98,7 @@
       "icon": "chart",
       "color": "#AF52DE",
       "desc": "数据分析、BI、图表与数据工程",
-      "count": 293
+      "count": 291
     },
     {
       "slug": "game",
@@ -122,7 +122,7 @@
       "icon": "bolt",
       "color": "#00C7BE",
       "desc": "CLI 工具、自动化、self-hosted 应用",
-      "count": 906
+      "count": 910
     },
     {
       "slug": "opensource",
@@ -130,29 +130,29 @@
       "icon": "heart",
       "color": "#FF6482",
       "desc": "社区活跃、文档完善的高质量开源项目",
-      "count": 1425
+      "count": 1424
     }
   ],
   "languages": [
     [
       "Python",
-      710
+      711
     ],
     [
       "TypeScript",
-      636
+      634
     ],
     [
       "JavaScript",
-      322
+      320
     ],
     [
       "Go",
-      283
+      284
     ],
     [
       "Rust",
-      214
+      215
     ],
     [
       "C++",
@@ -160,7 +160,7 @@
     ],
     [
       "Java",
-      145
+      144
     ],
     [
       "Swift",
@@ -172,23 +172,23 @@
     ],
     [
       "Jupyter Notebook",
-      82
+      81
     ],
     [
       "HTML",
-      55
+      56
     ],
     [
       "Shell",
-      52
+      51
     ],
     [
       "C",
-      47
+      45
     ],
     [
       "C#",
-      39
+      37
     ],
     [
       "Ruby",
@@ -204,14 +204,18 @@
     ],
     [
       "Vue",
-      12
+      13
     ],
     [
       "Dart",
-      10
+      11
     ],
     [
       "Markdown",
+      8
+    ],
+    [
+      "MDX",
       8
     ],
     [
@@ -219,19 +223,15 @@
       8
     ],
     [
-      "MDX",
-      7
-    ],
-    [
       "PowerShell",
       7
     ],
     [
-      "Objective-C",
-      7
+      "Lua",
+      6
     ],
     [
-      "Lua",
+      "Objective-C",
       6
     ],
     [
