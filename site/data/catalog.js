@@ -25,6 +25,7 @@ window.__GH_NAV_CATALOG__ = {
       items: [
         { n: 'Perplexity', d: '带引用的对话式搜索引擎', u: 'https://www.perplexity.ai', t: '搜索', b: '热门' },
         { n: 'NotebookLM', d: '把自己的资料变成可问答的知识库', u: 'https://notebooklm.google.com', t: '资料' },
+        { n: 'Knovum', d: '本机转写与 OCR 的桌面知识库，检索结果带可回跳出处', u: 'https://knovum.app', t: '开源' },
         { n: '秘塔 AI 搜索', d: '中文无广告结构化搜索与大纲生成', u: 'https://metaso.cn', t: '国产' },
         { n: 'Elicit', d: '面向科研文献的自动综述与数据抽取', u: 'https://elicit.com', t: '学术' },
         { n: 'Consensus', d: '从论文中找证据的学术搜索引擎', u: 'https://consensus.app', t: '学术' },
